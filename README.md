@@ -10,6 +10,8 @@
 
 Quantum algorithms for planning and search, on simulators: Grover search, quantum backtracking, amplitude estimation, quantum walks on game trees and QAOA.
 
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/quantum-planning/).
+
 ## Who this is for
 
 - **Researchers, students and teachers of quantum speedups for search**: exact Grover search
